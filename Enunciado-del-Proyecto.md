@@ -1,5 +1,5 @@
 ### Descripción General
-Este proyecto tiene como objetivo desarrollar un sistema para la gestión de una escuela de baloncesto. El sistema permitirá llevar un control detallado de los alumnos, incluyendo sus datos personales y físicos (altura, peso, edad, posición de juego). Además, proporcionará herramientas para la administración de pagos, permitiendo registrar y monitorizar las mensualidades de cada alumno, con detalles de los pagos realizados y pendientes.
+Este proyecto tiene como objetivo desarrollar un sistema para la gestión de una escuela de baloncesto. El sistema permitirá llevar un control detallado de los alumnos, incluyendo sus datos personales y físicos (altura, peso, edad, posición de juego, contacto, contacto de acudiente). Además, proporcionará herramientas para la administración de pagos, permitiendo registrar y monitorizar las mensualidades de cada alumno, con detalles de los pagos realizados y pendientes.
 
 Funcionalidades Clave
 * Gestión de Alumnos: Registro y actualización de la información personal y física de los alumnos, como altura, peso, edad y posición en el juego.
