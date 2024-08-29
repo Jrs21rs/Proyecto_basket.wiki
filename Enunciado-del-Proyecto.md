@@ -1,1 +1,9 @@
-Una escuela de baloncesto requiere un pagina la cual le permita llevar un control sobre los alumnos ingresados, los datos de los mismos tales como altura, peso, edad, posición de juego. A su vez que llevar un control de la mensualidad de cada uno, es decir, detalles de pagos realizados y pendientes. Un sistema de búsqueda de jugadores los cuales cumplan con los requisitos para enviarlos a la liga Bogotá  
+### Descripción General
+Este proyecto tiene como objetivo desarrollar un sistema integral para la gestión de una escuela de baloncesto. El sistema permitirá llevar un control detallado de los alumnos, incluyendo sus datos personales y físicos (altura, peso, edad, posición de juego). Además, proporcionará herramientas para la administración de pagos, permitiendo registrar y monitorizar las mensualidades de cada alumno, con detalles de los pagos realizados y pendientes.
+
+### Funcionalidades Clave
+* Gestión de Alumnos: Registro y actualización de la información personal y física de los alumnos, como altura, peso, edad y posición en el juego.
+
+* Control de Mensualidades: Administración de las mensualidades de cada alumno, con registros detallados de los pagos realizados y los montos pendientes.
+
+* Búsqueda de Jugadores: Implementación de un sistema de búsqueda avanzado que permitirá filtrar y seleccionar jugadores que cumplan con los requisitos específicos para ser recomendados a la liga de baloncesto de Bogotá.
