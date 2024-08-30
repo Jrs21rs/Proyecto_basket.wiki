@@ -1,4 +1,4 @@
-### [Modelo Conceptual]
+### Modelo Conceptual
 
 ***
 
