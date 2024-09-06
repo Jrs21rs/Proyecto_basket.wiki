@@ -1,4 +1,4 @@
-## Proyecto Gestión de escuela de baloncesto
+## Requerimientos
 ***
 |   Integrantes  |           Correo          |      Rol      |   Usuario funcional |
 |----------------|---------------------------|---------------|---------------------|
