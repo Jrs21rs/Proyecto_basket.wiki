@@ -1,6 +1,6 @@
 ## Requerimientos
 ***
-|   Integrantes  |           Correo          |      Rol      |   Usuario funcional |
+|     Código     |           Descripción     |      Rol      |   Usuario funcional |
 |----------------|---------------------------|---------------|---------------------|
 |   Leidy Cruz   |  lcruzo2@ucentral.edu.co  | Desarrollador ||
 | Jesús Rubiano  | jrubianos@ucentral.edu.co | Desarrollador ||
