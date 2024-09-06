@@ -1,5 +1,5 @@
 ### Modelo conceptual
-![image](https://github.com/user-attachments/assets/d4597612-4044-4274-8e80-092a2700027c)
+![Main](https://github.com/user-attachments/assets/880e7ca3-aee9-462f-a9aa-dc8087283576)
 
 | Concepto |    Descripción  |  Observaciones |
 |----------|-----------------|----------------|
