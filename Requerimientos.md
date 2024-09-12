@@ -2,5 +2,5 @@
 ***
 |     Código     |           Descripción     |      Rol      |   Usuario funcional |
 |----------------|---------------------------|---------------|---------------------|
-|   Leidy Cruz   |  lcruzo2@ucentral.edu.co  | Desarrollador ||
-| Jesús Rubiano  | jrubianos@ucentral.edu.co | Desarrollador ||
+|   Q-01  |  lcruzo2@ucentral.edu.co  | Desarrollador ||
+| Q-02 | jrubianos@ucentral.edu.co | Desarrollador ||
