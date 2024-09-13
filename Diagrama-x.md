@@ -1,4 +1,4 @@
-### Menú Principal
+### Menú Lateral
 ## Ejemplo
 
 | Campo| Información|
