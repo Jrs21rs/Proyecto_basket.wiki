@@ -9,4 +9,4 @@
 
 ***
 * [Requerimientos](https://github.com/Jrs21rs/Proyecto_basket/wiki/Requerimientos)
-* [Diagramas](https://github.com/Jrs21rs/Proyecto_basket/wiki/Diagrama-x)
+* [Casos de uso](https://github.com/Jrs21rs/Proyecto_basket/wiki/Diagrama-x)
