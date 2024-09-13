@@ -127,34 +127,38 @@
 | El sistema no guarda correctamente la información del alumno. |Mostrar un mensaje de error indicando que no se pudo guardar, y permitir al usuario intentar de nuevo o contactar soporte técnico.|
 
 
-### Menú Principal
+### Características de pago
 ## 
 
 | Campo| Información|
 | -----| ---- |
 | Autor | @Leidy&Jesus |
-| Nombre | < < Nombre corto con verbo en infinitivo > > |
-| Descripción | < < Detalle > > |
-| Datos salida| < < Listado o N/A > >  |
-| Actor | < < rol que ejecuta > >|
-| Requerimiento  base  | RQ-01 |
-| Precondiciones  | < < Listado o N/A > > |
-| Postcondiciones | < < Listado o N/A > >  |
+| Nombre | Definir características de pago  |
+| Descripción | Una vez completada la creación de un nuevo alumno, el sistema deberá permitir al usuario definir las características de pago, incluyendo la fecha de pago, el mes pagado, el valor pagado y los valores pendientes. |
+| Datos salida| Registro de la características de pago del alumno en la base de datos |
+| Actor | Usuario del sistema|
+| Requerimiento  base  | RQ-05 |
+| Precondiciones  | El alumno debe haber sido creado previamente con toda su información personal, física y del responsable. |
+| Postcondiciones | El sistema guardará las características de pago definidas y actualizará el registro del alumno.  |
 | Mockup| < < Imagen de referencia > > |
 
 ## Flujo 
 
 | Actor | Sistema|
 | -----| ---- |
-| < < #. Acción realizada por el actor > > |  |
-| | < < Acción realizada por el sistema> >  |
+|  El usuario completa el registro de un nuevo alumno. |El sistema muestra una pantalla o sección para definir las características de pago del alumno.  |
+|El usuario ingresa la fecha de pago, el mes pagado, el valor pagado y los valores pendientes. | El sistema valida los datos ingresados y verifica que sean consistentes. |
+|El usuario confirma los detalles de pago ingresados.| El sistema guarda las características de pago en la base de datos, vinculándolas al registro del alumno.|
+|El sistema notifica que las características de pago han sido registradas correctamente.| El registro del alumno se actualiza con la información de pago y se muestra en la lista de alumnos.|
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
+| El sistema no muestra la sección de características de pago. | Mostrar un mensaje de error e intentar recargar la sección de pago. |
+|Los datos de pago ingresados no son válidos. |Mostrar un mensaje de error con detalles del dato inválido y permitir al usuario corregirlo.|
+|El sistema no puede guardar las características de pago.| Mostrar un mensaje de error e indicar al usuario que intente guardar nuevamente.|
 
 ### Menú Principal
 ## 
