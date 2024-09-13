@@ -30,19 +30,19 @@
 | < < #. descripción del fallo > > |< < #. descripción de la solución > > |
 
 
-### Menú Principal
+### Listado de Alumnos
 ## 
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @Leidy&Jesus |
+| Autor | @Leidy & Jesús |
 | Nombre | < < Nombre corto con verbo en infinitivo > > |
-| Descripción | < < Detalle > > |
-| Datos salida| < < Listado o N/A > >  |
+| Descripción |  |
+| Datos salida|   |
 | Actor | < < rol que ejecuta > >|
 | Requerimiento  base  | RQ-01 |
-| Precondiciones  | < < Listado o N/A > > |
-| Postcondiciones | < < Listado o N/A > >  |
+| Precondiciones  | El usuario deberá ingresar el criterio de búsqueda (documento, edad, nombre). |
+| Postcondiciones | El usuario visualizará el listado filtrado o completo de alumnos.  |
 | Mockup| < < Imagen de referencia > > |
 
 ## Flujo 
