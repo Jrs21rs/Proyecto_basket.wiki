@@ -4,14 +4,14 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | @Leidy & Jesús |
-| Nombre | < < Crear botones de navegación en menú lateral > > |
-| Descripción | < < Crear un panel lateral con 4 botones para navegar entre los apartados: Página principal, Listado de alumnos, Mensualidades pagadas/pendientes, y Eventos próximos. El contenido del apartado seleccionado se desplegará en la parte derecha de la ventana sin ocultar el menú lateral. > > |
-| Datos salida| < <  N/A > >  |
-| Actor | < < Usuario del sistema > >|
+| Nombre | Crear botones de navegación en menú lateral |
+| Descripción | Crear un panel lateral con 4 botones para navegar entre los apartados: Página principal, Listado de alumnos, Mensualidades pagadas/pendientes, y Eventos próximos. El contenido del apartado seleccionado se desplegará en la parte derecha de la ventana sin ocultar el menú lateral. |
+| Datos salida|  N/A |
+| Actor | Usuario del sistema |
 | Requerimiento  base  | RQ-01 |
-| Precondiciones  | < < Usuario autenticado y con acceso a la interfaz del sistema. > > |
-| Postcondiciones | < < El usuario visualizará la sección seleccionada sin recargar la página completa. > >  |
-| Mockup| < < Imagen de referencia > > |
+| Precondiciones  | Usuario autenticado y con acceso a la interfaz del sistema. |
+| Postcondiciones | El usuario visualizará la sección seleccionada sin recargar la página completa. |
+| Mockup| Imagen de referencia |
 
 ## Flujo 
 
