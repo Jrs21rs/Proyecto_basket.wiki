@@ -48,9 +48,12 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| El usuario accede a la pantalla principal del sistema. | El sistema carga y muestra en la pantalla principal las estadísticas clave, incluyendo la cantidad de alumnos inscritos, el estado de las mensualidades pagadas/pendientes, y un resumen de los próximos eventos.  |
-| El usuario revisa la información en pantalla. | El sistema actualiza automáticamente los datos en tiempo real o cuando se realizan modificaciones en otras secciones del sistema. |
-|El usuario puede acceder a más detalles haciendo clic en las estadísticas (opcional).|El sistema redirige a la sección correspondiente si el usuario hace clic para obtener más información (ej. Listado de alumnos o mensualidades).|
+| 1. El usuario accede a la pantalla principal del sistema. | |
+| | 2. El sistema carga y muestra en la pantalla principal las estadísticas clave, incluyendo la cantidad de alumnos inscritos, el estado de las mensualidades pagadas/pendientes, y un resumen de los próximos eventos.  |
+| 3. El usuario revisa la información en pantalla. | |
+| | 4. El sistema actualiza automáticamente los datos en tiempo real o cuando se realizan modificaciones en otras secciones del sistema. |
+| 5. El usuario puede acceder a más detalles haciendo clic en las estadísticas (opcional).| |
+| | 6. El sistema redirige a la sección correspondiente si el usuario hace clic para obtener más información (ej. Listado de alumnos o mensualidades).|
 
 ### Excepciones
 
