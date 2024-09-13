@@ -148,10 +148,14 @@
 
 | Actor | Sistema|
 | -----| ---- |
-|  El usuario completa el registro de un nuevo alumno. |El sistema muestra una pantalla o sección para definir las características de pago del alumno.  |
-|El usuario ingresa la fecha de pago, el mes pagado, el valor pagado y los valores pendientes. | El sistema valida los datos ingresados y verifica que sean consistentes. |
-|El usuario confirma los detalles de pago ingresados.| El sistema guarda las características de pago en la base de datos, vinculándolas al registro del alumno.|
-|El sistema notifica que las características de pago han sido registradas correctamente.| El registro del alumno se actualiza con la información de pago y se muestra en la lista de alumnos.|
+|  1. El usuario completa el registro de un nuevo alumno. | |
+| | 2. El sistema muestra una pantalla o sección para definir las características de pago del alumno.  |
+| 3. El usuario ingresa la fecha de pago, el mes pagado, el valor pagado y los valores pendientes. | |
+| | 4. El sistema valida los datos ingresados y verifica que sean consistentes. |
+| 5. El usuario confirma los detalles de pago ingresados.| |
+| | 6. El sistema guarda las características de pago en la base de datos, vinculándolas al registro del alumno.|
+| | 7. El sistema notifica que las características de pago han sido registradas correctamente.| 
+| | 8. El registro del alumno se actualiza con la información de pago y se muestra en la lista de alumnos.|
 
 ### Excepciones
 
@@ -179,11 +183,15 @@
 
 | Actor | Sistema|
 | -----| ---- |
-|El usuario presiona el botón "Eliminar alumno".|  El sistema despliega un panel donde solicita al usuario que ingrese el documento de identificación del alumno a eliminar. |
-|El usuario ingresa el documento del alumno y confirma la entrada. | El sistema busca en la base de datos el documento ingresado y muestra la información asociada al alumno (nombre, edad, contacto, etc.). |
-|El usuario revisa la información y confirma si desea eliminar al alumno.| El sistema solicita una segunda confirmación para proceder con la eliminación.|
-|El usuario confirma la eliminación del alumno.| El sistema elimina el registro del alumno de la base de datos y actualiza el listado de alumnos.|
-| El sistema notifica que el alumno ha sido eliminado correctamente.||
+| 1. El usuario presiona el botón "Eliminar alumno".| |
+| | 2. El sistema despliega un panel donde solicita al usuario que ingrese el documento de identificación del alumno a eliminar. |
+| 3. El usuario ingresa el documento del alumno y confirma la entrada. | |
+| | 4. El sistema busca en la base de datos el documento ingresado y muestra la información asociada al alumno (nombre, edad, contacto, etc.). |
+| 5. El usuario revisa la información y confirma si desea eliminar al alumno.| |
+| | 6. El sistema solicita una segunda confirmación para proceder con la eliminación.|
+| 7. El usuario confirma la eliminación del alumno.| |
+| | 8. El sistema elimina el registro del alumno de la base de datos y actualiza el listado de alumnos.|
+| | 9. El sistema notifica que el alumno ha sido eliminado correctamente.|
 
 ### Excepciones
 
@@ -210,9 +218,12 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| El usuario hace doble clic en el documento de identificación del alumno en el listado | El sistema muestra un formulario con los datos actuales del alumno, incluyendo información personal, física y del responsable  |
-|El usuario edita los campos necesarios en el formulario | El sistema valida la información ingresada y guarda los cambios en la base de datos |
-|El usuario confirma la actualización de los datos | El sistema actualiza el listado de alumnos con la nueva información |
+| 1. El usuario hace doble clic en el documento de identificación del alumno en el listado | |
+| |  2. El sistema muestra un formulario con los datos actuales del alumno, incluyendo información personal, física y del responsable  |
+| 3. El usuario edita los campos necesarios en el formulario | |
+| | 4. El sistema valida la información ingresada y guarda los cambios en la base de datos |
+| 5. El usuario confirma la actualización de los datos ||
+| | 6. El sistema actualiza el listado de alumnos con la nueva información |
 
 ### Excepciones
 
@@ -239,8 +250,10 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| El usuario solicita ver el estado de las mensualidades de los alumnos |El sistema recupera los datos de los alumnos y sus mensualidades de la base de datos  |
-|El usuario visualiza el listado con el documento de identificación, nombre del alumno y estado de pago de la mensualidad (pagado/pendiente) | El sistema muestra el listado con los datos recuperados, destacando el estado de pago de cada alumno |
+| 1. El usuario solicita ver el estado de las mensualidades de los alumnos | | 
+| | 2. El sistema recupera los datos de los alumnos y sus mensualidades de la base de datos  |
+| 3. El usuario visualiza el listado con el documento de identificación, nombre del alumno y estado de pago de la mensualidad (pagado/pendiente) | | 
+| 4. El sistema muestra el listado con los datos recuperados, destacando el estado de pago de cada alumno | |
 
 ### Excepciones
 
@@ -267,9 +280,12 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| El usuario selecciona una fecha en el calendario para designar un partido o entrenamiento|  El sistema muestra un formulario para ingresar los detalles del evento (lugar, fecha, duración, asistentes, etc.) |
-| El usuario completa los datos del evento y confirma la creación| El sistema valida la información ingresada, guarda los datos del evento y actualiza el calendario|
-| El usuario revisa el calendario con los eventos próximos| El sistema muestra el evento en el calendario y envía notificaciones a los asistentes convocados|
+| 1. El usuario selecciona una fecha en el calendario para designar un partido o entrenamiento| |
+| | 2. El sistema muestra un formulario para ingresar los detalles del evento (lugar, fecha, duración, asistentes, etc.) |
+| 3. El usuario completa los datos del evento y confirma la creación| |
+| | 4. El sistema valida la información ingresada, guarda los datos del evento y actualiza el calendario|
+| 5. El usuario revisa el calendario con los eventos próximos| | 
+| | 6. El sistema muestra el evento en el calendario y envía notificaciones a los asistentes convocados|
 
 ### Excepciones
 
