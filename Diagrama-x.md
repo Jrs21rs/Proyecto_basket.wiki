@@ -80,9 +80,12 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| El usuario selecciona la opción "Listado de Alumnos" en el menú lateral. | El sistema carga y muestra en el lado derecho de la ventana el listado de todos los alumnos inscritos, mostrando los datos de cada alumno: documento, nombres, edad, número de contacto, nombres del responsable, y número de contacto del responsable. |
-|El usuario utiliza la barra de búsqueda para ingresar un criterio de filtrado (por ejemplo, documento, edad o nombre). | El sistema aplica el filtro y muestra únicamente los alumnos que coincidan con el criterio ingresado. |
-|El usuario puede interactuar con la lista, viendo los detalles de cada alumno o seleccionando uno para edición (opcional).|El sistema muestra la información completa del alumno seleccionado o permite la edición de los datos.|
+| 1. El usuario selecciona la opción "Listado de Alumnos" en el menú lateral. | |
+| | 2. El sistema carga y muestra en el lado derecho de la ventana el listado de todos los alumnos inscritos, mostrando los datos de cada alumno: documento, nombres, edad, número de contacto, nombres del responsable, y número de contacto del responsable. |
+| 3. El usuario utiliza la barra de búsqueda para ingresar un criterio de filtrado (por ejemplo, documento, edad o nombre). | |
+| | 4. El sistema aplica el filtro y muestra únicamente los alumnos que coincidan con el criterio ingresado. |
+| 5. El usuario puede interactuar con la lista, viendo los detalles de cada alumno o seleccionando uno para edición (opcional).| |
+| | 6. El sistema muestra la información completa del alumno seleccionado o permite la edición de los datos.|
 
 ### Excepciones
 
