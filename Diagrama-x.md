@@ -17,8 +17,10 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| < < #. Acción realizada por el actor > > |  |
-| | < < Acción realizada por el sistema> >  |
+| El usuario abre la aplicación y accede al menú lateral. | El sistema muestra el menú lateral con los 4 botones de navegación: Página principal, Listado de alumnos, Mensualidades pagadas/pendientes, Eventos próximos. |
+| El usuario selecciona un botón del menú (ej. Listado de alumnos). | El sistema carga la sección correspondiente (Listado de alumnos) en el lado derecho de la pantalla, sin ocultar el menú lateral.  |
+|El usuario interactúa con la nueva sección. | El sistema procesa las interacciones (filtrar, ver, editar, etc.) manteniendo el menú lateral visible para permitir una nueva navegación. |
+
 
 
 ## Excepciones
