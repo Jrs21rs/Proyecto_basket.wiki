@@ -1,4 +1,4 @@
-
+### Modelo Conceptual
 
 ***
 
@@ -9,4 +9,4 @@
 
 ***
 * [Requerimientos](https://github.com/Jrs21rs/Proyecto_basket/wiki/Requerimientos)
-* [Diagramas](https://github.com/Jrs21rs/Proyecto_basket/wiki/Diagrama-x)### Modelo Conceptual
+* [Diagramas](https://github.com/Jrs21rs/Proyecto_basket/wiki/Diagrama-x)
