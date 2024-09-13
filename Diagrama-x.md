@@ -27,7 +27,8 @@
 
 | Paso | Solución|
 | -----| ---- |
-| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
+| El botón seleccionado no carga la página correspondiente. |Mostrar un mensaje de error indicando que no se puede cargar el contenido, e intentar nuevamente después de recargar el menú. |
+|El menú lateral no se muestra o aparece vacío. | Recargar el sistema y verificar la correcta carga de los botones de navegación.|
 
 
 ### Listado de Alumnos
