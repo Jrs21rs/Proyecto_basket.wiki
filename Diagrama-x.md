@@ -1,5 +1,4 @@
-### Menú Lateral
-## Ejemplo
+## Menú Lateral
 
 | Campo| Información|
 | -----| ---- |
@@ -13,7 +12,7 @@
 | Postcondiciones | El usuario visualizará la sección seleccionada sin recargar la página completa. |
 | Mockup| Imagen de referencia |
 
-## Flujo 
+### Flujo 
 
 | Actor | Sistema|
 | -----| ---- |
@@ -23,7 +22,6 @@
 | | 4. El sistema carga la sección correspondiente (Listado de alumnos) en el lado derecho de la pantalla, sin ocultar el menú lateral.|
 | 5. El usuario interactúa con la nueva sección.| |
 | |6. El sistema procesa las interacciones (filtrar, ver, editar, etc.) manteniendo el menú lateral visible para permitir una nueva navegación.|
-
 
 
 ## Excepciones
