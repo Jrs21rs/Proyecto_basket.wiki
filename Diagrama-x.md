@@ -93,34 +93,39 @@
 | El listado de alumnos no se carga. |Mostrar un mensaje de error y recargar los datos desde la base de datos. |
 |El filtro no arroja resultados. |Mostrar un mensaje indicando que no se encontraron coincidencias y ofrecer opciones de ajuste en el filtro.|
 
-### Menú Principal
+### Alumno Nuevo
 ## 
 
 | Campo| Información|
 | -----| ---- |
 | Autor | @Leidy&Jesus |
-| Nombre | < < Nombre corto con verbo en infinitivo > > |
-| Descripción | < < Detalle > > |
-| Datos salida| < < Listado o N/A > >  |
-| Actor | < < rol que ejecuta > >|
-| Requerimiento  base  | RQ-01 |
-| Precondiciones  | < < Listado o N/A > > |
-| Postcondiciones | < < Listado o N/A > >  |
+| Nombre | Crear un alumno nuevo |
+| Descripción | Al presionar el botón de "crear alumno", se desplegará una pantalla con un formulario para ingresar la información personal, física del alumno, y la información del responsable. Luego, se podrán definir las características de pago, como la fecha de pago, mes pagado, valor pagado y valores pendientes. |
+| Datos salida| Registro del alumno con su información personal, física, del responsable y detalles de pago en la base de datos |
+| Actor | Usuario del sistema |
+| Requerimiento  base  | RQ-04 |
+| Precondiciones  | El usuario debe tener permisos para crear nuevos alumnos en el sistema. |
+| Postcondiciones | El alumno nuevo será registrado correctamente en el sistema, incluyendo su información personal, física, del responsable y detalles de pago. |
 | Mockup| < < Imagen de referencia > > |
 
 ## Flujo 
 
 | Actor | Sistema|
 | -----| ---- |
-| < < #. Acción realizada por el actor > > |  |
-| | < < Acción realizada por el sistema> >  |
+| El usuario presiona el botón "Crear alumno" en la interfaz. | El sistema despliega una pantalla con un formulario para ingresar la información personal del alumno: nombres completos, apellidos, tipo de documento, documento de identidad, teléfono, correo, dirección, barrio, y género. |
+| El usuario completa la información personal del alumno y procede a la siguiente sección.|  El sistema despliega la segunda parte del formulario para ingresar los datos físicos del alumno: altura, peso, edad, posición en el juego y una descripción del jugador. |
+|El usuario completa la información física y procede a la siguiente sección.|  El sistema despliega la tercera parte del formulario para ingresar la información del responsable: nombres completos, apellidos, tipo de documento, documento de identidad, teléfono, correo, dirección, barrio, género, y parentesco con el alumno.|
+|El usuario completa los datos del responsable y procede a la sección final.| El sistema despliega un apartado para definir las características de pago: fecha de pago, mes pagado, valor pagado y valores pendientes.|
+|El usuario define las características de pago del alumno. | El sistema guarda la información del alumno, su responsable y sus características de pago en la base de datos, y actualiza el listado de alumnos. |
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
+| El formulario no se despliega correctamente. |Mostrar un mensaje de error e intentar recargar el formulario. |
+| El sistema no guarda correctamente la información del alumno. |Mostrar un mensaje de error indicando que no se pudo guardar, y permitir al usuario intentar de nuevo o contactar soporte técnico.|
+
 
 ### Menú Principal
 ## 
