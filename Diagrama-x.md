@@ -23,17 +23,14 @@
 | 5. El usuario interactúa con la nueva sección.| |
 | |6. El sistema procesa las interacciones (filtrar, ver, editar, etc.) manteniendo el menú lateral visible para permitir una nueva navegación.|
 
-
-## Excepciones
+### Excepciones
 
 | Paso | Solución|
 | -----| ---- |
 | El botón seleccionado no carga la página correspondiente. |Mostrar un mensaje de error indicando que no se puede cargar el contenido, e intentar nuevamente después de recargar el menú. |
 |El menú lateral no se muestra o aparece vacío. | Recargar el sistema y verificar la correcta carga de los botones de navegación.|
 
-
-### Pantalla principal
-## 
+## Pantalla principal
 
 | Campo| Información|
 | -----| ---- |
@@ -47,7 +44,7 @@
 | Postcondiciones | El usuario visualizará las estadísticas clave en la pantalla principal sin necesidad de navegar por otros apartados.  |
 | Mockup| < < Imagen de referencia > > |
 
-## Flujo 
+### Flujo 
 
 | Actor | Sistema|
 | -----| ---- |
@@ -55,20 +52,18 @@
 | El usuario revisa la información en pantalla. | El sistema actualiza automáticamente los datos en tiempo real o cuando se realizan modificaciones en otras secciones del sistema. |
 |El usuario puede acceder a más detalles haciendo clic en las estadísticas (opcional).|El sistema redirige a la sección correspondiente si el usuario hace clic para obtener más información (ej. Listado de alumnos o mensualidades).|
 
-
-## Excepciones
+### Excepciones
 
 | Paso | Solución|
 | -----| ---- |
 | Las estadísticas no se cargan correctamente. |Las estadísticas no se cargan correctamente. |
 |Las estadísticas no se actualizan en tiempo real.| Permitir al usuario refrescar manualmente la pantalla o implementar un temporizador para forzar la actualización.|
 
-### Listado de Alumnos
-## 
+## Listado de Alumnos
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @Leidy&Jesus |
+| Autor | @Leidy & Jesús |
 | Nombre | Visualizar y filtrar listado de alumnos inscritos|
 | Descripción | Crear un apartado donde se muestre el listado de alumnos inscritos, mostrando datos clave como documento, nombres, edad, número de contacto, nombres del responsable y número de contacto del responsable. Este listado permitirá filtrar alumnos por documento, edad y/o nombre. |
 | Datos salida| Listado de alumnos con información personal, incluyendo filtros por documento, edad y nombre  |
@@ -78,7 +73,7 @@
 | Postcondiciones | El usuario visualizará el listado de alumnos con la información correspondiente y podrá filtrar por los criterios seleccionados. |
 | Mockup| < < Imagen de referencia > > |
 
-## Flujo 
+### Flujo 
 
 | Actor | Sistema|
 | -----| ---- |
@@ -86,20 +81,18 @@
 |El usuario utiliza la barra de búsqueda para ingresar un criterio de filtrado (por ejemplo, documento, edad o nombre). | El sistema aplica el filtro y muestra únicamente los alumnos que coincidan con el criterio ingresado. |
 |El usuario puede interactuar con la lista, viendo los detalles de cada alumno o seleccionando uno para edición (opcional).|El sistema muestra la información completa del alumno seleccionado o permite la edición de los datos.|
 
-
-## Excepciones
+### Excepciones
 
 | Paso | Solución|
 | -----| ---- |
 | El listado de alumnos no se carga. |Mostrar un mensaje de error y recargar los datos desde la base de datos. |
 |El filtro no arroja resultados. |Mostrar un mensaje indicando que no se encontraron coincidencias y ofrecer opciones de ajuste en el filtro.|
 
-### Alumno Nuevo
-## 
+## Alumno Nuevo
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @Leidy&Jesus |
+| Autor | @Leidy & Jesús |
 | Nombre | Crear un alumno nuevo |
 | Descripción | Al presionar el botón de "crear alumno", se desplegará una pantalla con un formulario para ingresar la información personal, física del alumno, y la información del responsable. Luego, se podrán definir las características de pago, como la fecha de pago, mes pagado, valor pagado y valores pendientes. |
 | Datos salida| Registro del alumno con su información personal, física, del responsable y detalles de pago en la base de datos |
@@ -109,7 +102,7 @@
 | Postcondiciones | El alumno nuevo será registrado correctamente en el sistema, incluyendo su información personal, física, del responsable y detalles de pago. |
 | Mockup| < < Imagen de referencia > > |
 
-## Flujo 
+### Flujo 
 
 | Actor | Sistema|
 | -----| ---- |
@@ -119,21 +112,18 @@
 |El usuario completa los datos del responsable y procede a la sección final.| El sistema despliega un apartado para definir las características de pago: fecha de pago, mes pagado, valor pagado y valores pendientes.|
 |El usuario define las características de pago del alumno. | El sistema guarda la información del alumno, su responsable y sus características de pago en la base de datos, y actualiza el listado de alumnos. |
 
-
-## Excepciones
+### Excepciones
 
 | Paso | Solución|
 | -----| ---- |
 | El formulario no se despliega correctamente. |Mostrar un mensaje de error e intentar recargar el formulario. |
 | El sistema no guarda correctamente la información del alumno. |Mostrar un mensaje de error indicando que no se pudo guardar, y permitir al usuario intentar de nuevo o contactar soporte técnico.|
 
-
-### Características de pago
-## 
+## Características de pago
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @Leidy&Jesus |
+| Autor | @Leidy & Jesús |
 | Nombre | Definir características de pago  |
 | Descripción | Una vez completada la creación de un nuevo alumno, el sistema deberá permitir al usuario definir las características de pago, incluyendo la fecha de pago, el mes pagado, el valor pagado y los valores pendientes. |
 | Datos salida| Registro de la características de pago del alumno en la base de datos |
@@ -143,7 +133,7 @@
 | Postcondiciones | El sistema guardará las características de pago definidas y actualizará el registro del alumno.  |
 | Mockup| < < Imagen de referencia > > |
 
-## Flujo 
+### Flujo 
 
 | Actor | Sistema|
 | -----| ---- |
@@ -152,8 +142,7 @@
 |El usuario confirma los detalles de pago ingresados.| El sistema guarda las características de pago en la base de datos, vinculándolas al registro del alumno.|
 |El sistema notifica que las características de pago han sido registradas correctamente.| El registro del alumno se actualiza con la información de pago y se muestra en la lista de alumnos.|
 
-
-## Excepciones
+### Excepciones
 
 | Paso | Solución|
 | -----| ---- |
@@ -161,12 +150,11 @@
 |Los datos de pago ingresados no son válidos. |Mostrar un mensaje de error con detalles del dato inválido y permitir al usuario corregirlo.|
 |El sistema no puede guardar las características de pago.| Mostrar un mensaje de error e indicar al usuario que intente guardar nuevamente.|
 
-### Botón eliminación 
-## 
+## Botón eliminación
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @Leidy&Jesus |
+| Autor | @Leidy & Jesús |
 | Nombre | Eliminar alumno |
 | Descripción | Al presionar el botón de "eliminar alumno", el sistema deberá desplegar un panel donde se solicite el documento de identificación del alumno a eliminar. Una vez ingresado, el sistema seleccionará el documento en la base de datos, mostrará la información asociada al alumno, y pedirá la confirmación para proceder con la eliminación. |
 | Datos salida| Confirmación de eliminación del alumno o cancelación del proceso.  |
@@ -176,7 +164,7 @@
 | Postcondiciones | Si se confirma, el registro del alumno será eliminado de la base de datos. Si se cancela, el proceso de eliminación no continuará.  |
 | Mockup| < < Imagen de referencia > > |
 
-## Flujo 
+### Flujo 
 
 | Actor | Sistema|
 | -----| ---- |
@@ -186,21 +174,18 @@
 |El usuario confirma la eliminación del alumno.| El sistema elimina el registro del alumno de la base de datos y actualiza el listado de alumnos.|
 | El sistema notifica que el alumno ha sido eliminado correctamente.||
 
-
-
-## Excepciones
+### Excepciones
 
 | Paso | Solución|
 | -----| ---- |
 | El documento ingresado no corresponde a ningún alumno registrado.| Mostrar un mensaje de error indicando que no se encontró el alumno, e invitar al usuario a ingresar un documento válido o cancelar el proceso. |
 |El sistema no puede eliminar el alumno de la base de datos.| Mostrar un mensaje de error indicando que no se pudo completar la eliminación, y ofrecer la opción de intentar nuevamente o contactar soporte.|
 
-### Actualizar datos de alumno
-## 
+## Actualizar datos de alumno
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @Leidy&Jesus |
+| Autor | @Leidy & Jesús |
 | Nombre | Actualizar datos |
 | Descripción | Permitir la actualización de los datos de un alumno al hacer doble clic en su documento de identificación dentro del listado. Se mostrará un formulario editable con la información actual del alumno, donde se podrá modificar su información personal, física y los datos del responsable. |
 | Datos salida| Listado de alumnos actualizado  |
@@ -210,7 +195,7 @@
 | Postcondiciones | Los datos del alumno se actualizan correctamente en el sistema. El listado de alumnos muestra la información modificada |
 | Mockup| < < Imagen de referencia > > |
 
-## Flujo 
+### Flujo 
 
 | Actor | Sistema|
 | -----| ---- |
@@ -218,21 +203,18 @@
 |El usuario edita los campos necesarios en el formulario | El sistema valida la información ingresada y guarda los cambios en la base de datos |
 |El usuario confirma la actualización de los datos | El sistema actualiza el listado de alumnos con la nueva información |
 
-
-## Excepciones
+### Excepciones
 
 | Paso | Solución|
 | -----| ---- |
 | No se encuentra el alumno en la base de datos |Mostrar un mensaje de error indicando que el alumno no existe |
 |Los datos ingresados no son válidos |El sistema muestra un mensaje de error indicando los campos incorrectos y solicita corrección|
 
-
-### Estado de mensualidades de alumnos
-## 
+## Estado de mensualidades de alumnos
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @Leidy&Jesus |
+| Autor | @Leidy & Jesús |
 | Nombre | Visualizar estado de mensualidades de alumnos |
 | Descripción | Permitir la visualización de un listado que muestre el estado de las mensualidades pagadas o pendientes de los alumnos. El listado incluirá el documento de identificación, el nombre de cada alumno y el estado de pago de la mensualidad correspondiente. |
 | Datos salida| Listado de alumnos con estado de pago de mensualidad  |
@@ -242,27 +224,25 @@
 | Postcondiciones | Se muestra el listado de alumnos con el estado actualizado de sus mensualidades |
 | Mockup| < < Imagen de referencia > > |
 
-## Flujo 
+### Flujo 
 
 | Actor | Sistema|
 | -----| ---- |
 | El usuario solicita ver el estado de las mensualidades de los alumnos |El sistema recupera los datos de los alumnos y sus mensualidades de la base de datos  |
 |El usuario visualiza el listado con el documento de identificación, nombre del alumno y estado de pago de la mensualidad (pagado/pendiente) | El sistema muestra el listado con los datos recuperados, destacando el estado de pago de cada alumno |
 
-
-## Excepciones
+### Excepciones
 
 | Paso | Solución|
 | -----| ---- |
 | No hay datos de mensualidades en la base de datos |El sistema muestra un mensaje de que no hay información disponible sobre las mensualidades |
 |Error en la carga del listado| El sistema muestra un mensaje de error e intenta recargar los datos o solicita al usuario que lo intente más tarde|
 
-### fechas de partidos y entrenamientos
-## 
+## Fechas de partidos y entrenamientos 
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @Leidy&Jesus |
+| Autor | @Leidy & Jesús |
 | Nombre | Designar Eventos |
 | Descripción | Permitir la designación de fechas de partidos y entrenamientos en un calendario, indicando lugar, fecha, duración, asistentes y detalles de la convocatoria o evento según se requiera. El sistema mostrará los eventos más cercanos a la fecha actual.|
 | Datos salida| Listado de eventos programados (partidos/entrenamientos) |
@@ -272,7 +252,7 @@
 | Postcondiciones | El calendario se actualiza con la nueva información del evento. Los asistentes reciben notificación de la convocatoria  |
 | Mockup| < < Imagen de referencia > > |
 
-## Flujo 
+### Flujo 
 
 | Actor | Sistema|
 | -----| ---- |
@@ -280,13 +260,10 @@
 | El usuario completa los datos del evento y confirma la creación| El sistema valida la información ingresada, guarda los datos del evento y actualiza el calendario|
 | El usuario revisa el calendario con los eventos próximos| El sistema muestra el evento en el calendario y envía notificaciones a los asistentes convocados|
 
-
-## Excepciones
+### Excepciones
 
 | Paso | Solución|
 | -----| ---- |
 |  La instalación seleccionada no está disponible| El sistema notifica la indisponibilidad de la instalación y sugiere otra fecha o lugar |
 |Error al guardar el evento| El sistema muestra un mensaje de error y permite reintentar la operación|
-
-
 
