@@ -1,14 +1,14 @@
-### Almacenar un destino de viaje
-## Identificación
+### Menú Principal
+## 
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @usuario - fecha en formato dd/MM/yyyy |
+| Autor | @Leidy&Jesus - fecha en formato dd/MM/yyyy |
 | Nombre | < < Nombre corto con verbo en infinitivo > > |
 | Descripción | < < Detalle > > |
 | Datos salida| < < Listado o N/A > >  |
 | Actor | < < rol que ejecuta > >|
-| Requerimiento  base  | < < Código de requerimiento asociado > >|
+| Requerimiento  base  | < < RQ-01 > >|
 | Precondiciones  | < < Listado o N/A > > |
 | Postcondiciones | < < Listado o N/A > >  |
 | Mockup| < < Imagen de referencia > > |
