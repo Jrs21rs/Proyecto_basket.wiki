@@ -31,34 +31,36 @@
 |El menú lateral no se muestra o aparece vacío. | Recargar el sistema y verificar la correcta carga de los botones de navegación.|
 
 
-### Listado de Alumnos
+### Pantalla principal
 ## 
 
 | Campo| Información|
 | -----| ---- |
 | Autor | @Leidy & Jesús |
-| Nombre | < < Nombre corto con verbo en infinitivo > > |
-| Descripción |  |
-| Datos salida|   |
-| Actor | < < rol que ejecuta > >|
-| Requerimiento  base  | RQ-01 |
-| Precondiciones  | El usuario deberá ingresar el criterio de búsqueda (documento, edad, nombre). |
-| Postcondiciones | El usuario visualizará el listado filtrado o completo de alumnos.  |
+| Nombre | Visualizar estadísticas clave en pantalla principal |
+| Descripción | Crear una pantalla principal que muestre estadísticas clave, como la cantidad de alumnos inscritos, mensualidades pagadas/pendientes y próximos eventos, permitiendo al usuario del sistema obtener una visión rápida de los datos importantes.|
+| Datos salida| Listado de estadísticas clave: cantidad de alumnos inscritos, mensualidades pagadas/pendientes, próximos eventos  |
+| Actor | Usuario del sistema|
+| Requerimiento  base  | RQ-02|
+| Precondiciones  | El usuario debe estar autenticado en el sistema. |
+| Postcondiciones | El usuario visualizará las estadísticas clave en la pantalla principal sin necesidad de navegar por otros apartados.  |
 | Mockup| < < Imagen de referencia > > |
 
 ## Flujo 
 
 | Actor | Sistema|
 | -----| ---- |
-| < < #. Acción realizada por el actor > > |  |
-| | < < Acción realizada por el sistema> >  |
+| El usuario accede a la pantalla principal del sistema. | El sistema carga y muestra en la pantalla principal las estadísticas clave, incluyendo la cantidad de alumnos inscritos, el estado de las mensualidades pagadas/pendientes, y un resumen de los próximos eventos.  |
+| El usuario revisa la información en pantalla. | El sistema actualiza automáticamente los datos en tiempo real o cuando se realizan modificaciones en otras secciones del sistema. |
+|El usuario puede acceder a más detalles haciendo clic en las estadísticas (opcional).|El sistema redirige a la sección correspondiente si el usuario hace clic para obtener más información (ej. Listado de alumnos o mensualidades).|
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
+| Las estadísticas no se cargan correctamente. |Las estadísticas no se cargan correctamente. |
+|Las estadísticas no se actualizan en tiempo real.| Permitir al usuario refrescar manualmente la pantalla o implementar un temporizador para forzar la actualización.|
 
 ### Menú Principal
 ## 
