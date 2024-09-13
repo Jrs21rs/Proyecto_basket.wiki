@@ -112,11 +112,16 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| El usuario presiona el botón "Crear alumno" en la interfaz. | El sistema despliega una pantalla con un formulario para ingresar la información personal del alumno: nombres completos, apellidos, tipo de documento, documento de identidad, teléfono, correo, dirección, barrio, y género. |
-| El usuario completa la información personal del alumno y procede a la siguiente sección.|  El sistema despliega la segunda parte del formulario para ingresar los datos físicos del alumno: altura, peso, edad, posición en el juego y una descripción del jugador. |
-|El usuario completa la información física y procede a la siguiente sección.|  El sistema despliega la tercera parte del formulario para ingresar la información del responsable: nombres completos, apellidos, tipo de documento, documento de identidad, teléfono, correo, dirección, barrio, género, y parentesco con el alumno.|
-|El usuario completa los datos del responsable y procede a la sección final.| El sistema despliega un apartado para definir las características de pago: fecha de pago, mes pagado, valor pagado y valores pendientes.|
-|El usuario define las características de pago del alumno. | El sistema guarda la información del alumno, su responsable y sus características de pago en la base de datos, y actualiza el listado de alumnos. |
+| 1. El usuario presiona el botón "Crear alumno" en la interfaz. | | 
+| | 2. El sistema despliega una pantalla con un formulario para ingresar la información personal del alumno: nombres completos, apellidos, tipo de documento, documento de identidad, teléfono, correo, dirección, barrio, y género. |
+| 3. El usuario completa la información personal del alumno y procede a la siguiente sección.| |
+| | 4. El sistema despliega la segunda parte del formulario para ingresar los datos físicos del alumno: altura, peso, edad, posición en el juego y una descripción del jugador. |
+| 5. El usuario completa la información física y procede a la siguiente sección. | | 
+| | 6. El sistema despliega la tercera parte del formulario para ingresar la información del responsable: nombres completos, apellidos, tipo de documento, documento de identidad, teléfono, correo, dirección, barrio, género, y parentesco con el alumno.|
+| 7. El usuario completa los datos del responsable y procede a la sección final.| | 
+| | 8. El sistema despliega un apartado para definir las características de pago: fecha de pago, mes pagado, valor pagado y valores pendientes.|
+| 9. El usuario define las características de pago del alumno. | | 
+| | 10. El sistema guarda la información del alumno, su responsable y sus características de pago en la base de datos, y actualiza el listado de alumnos. |
 
 ### Excepciones
 
