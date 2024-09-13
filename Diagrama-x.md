@@ -253,7 +253,7 @@
 | 1. El usuario solicita ver el estado de las mensualidades de los alumnos | | 
 | | 2. El sistema recupera los datos de los alumnos y sus mensualidades de la base de datos  |
 | 3. El usuario visualiza el listado con el documento de identificación, nombre del alumno y estado de pago de la mensualidad (pagado/pendiente) | | 
-| 4. El sistema muestra el listado con los datos recuperados, destacando el estado de pago de cada alumno | |
+| | 4. El sistema muestra el listado con los datos recuperados, destacando el estado de pago de cada alumno |
 
 ### Excepciones
 
