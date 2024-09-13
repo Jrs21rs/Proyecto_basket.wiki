@@ -62,34 +62,36 @@
 | Las estadísticas no se cargan correctamente. |Las estadísticas no se cargan correctamente. |
 |Las estadísticas no se actualizan en tiempo real.| Permitir al usuario refrescar manualmente la pantalla o implementar un temporizador para forzar la actualización.|
 
-### Menú Principal
+### Listado de Alumnos
 ## 
 
 | Campo| Información|
 | -----| ---- |
 | Autor | @Leidy&Jesus |
-| Nombre | < < Nombre corto con verbo en infinitivo > > |
-| Descripción | < < Detalle > > |
-| Datos salida| < < Listado o N/A > >  |
-| Actor | < < rol que ejecuta > >|
-| Requerimiento  base  | RQ-01 |
-| Precondiciones  | < < Listado o N/A > > |
-| Postcondiciones | < < Listado o N/A > >  |
+| Nombre | Visualizar y filtrar listado de alumnos inscritos|
+| Descripción | Crear un apartado donde se muestre el listado de alumnos inscritos, mostrando datos clave como documento, nombres, edad, número de contacto, nombres del responsable y número de contacto del responsable. Este listado permitirá filtrar alumnos por documento, edad y/o nombre. |
+| Datos salida| Listado de alumnos con información personal, incluyendo filtros por documento, edad y nombre  |
+| Actor | Usuario del sistema|
+| Requerimiento  base  | RQ-03 |
+| Precondiciones  | El usuario debe tener permisos para acceder al listado de alumnos. |
+| Postcondiciones | El usuario visualizará el listado de alumnos con la información correspondiente y podrá filtrar por los criterios seleccionados. |
 | Mockup| < < Imagen de referencia > > |
 
 ## Flujo 
 
 | Actor | Sistema|
 | -----| ---- |
-| < < #. Acción realizada por el actor > > |  |
-| | < < Acción realizada por el sistema> >  |
+| El usuario selecciona la opción "Listado de Alumnos" en el menú lateral. | El sistema carga y muestra en el lado derecho de la ventana el listado de todos los alumnos inscritos, mostrando los datos de cada alumno: documento, nombres, edad, número de contacto, nombres del responsable, y número de contacto del responsable. |
+|El usuario utiliza la barra de búsqueda para ingresar un criterio de filtrado (por ejemplo, documento, edad o nombre). | El sistema aplica el filtro y muestra únicamente los alumnos que coincidan con el criterio ingresado. |
+|El usuario puede interactuar con la lista, viendo los detalles de cada alumno o seleccionando uno para edición (opcional).|El sistema muestra la información completa del alumno seleccionado o permite la edición de los datos.|
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
+| El listado de alumnos no se carga. |Mostrar un mensaje de error y recargar los datos desde la base de datos. |
+|El filtro no arroja resultados. |Mostrar un mensaje indicando que no se encontraron coincidencias y ofrecer opciones de ajuste en el filtro.|
 
 ### Menú Principal
 ## 
