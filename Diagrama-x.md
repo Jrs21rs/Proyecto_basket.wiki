@@ -19,7 +19,8 @@
 | -----| ---- |
 | 1. El usuario abre la aplicación y accede al menú lateral. |  | 
 |  | 2. El sistema muestra el menú lateral con los 4 botones de navegación: Página principal, Listado de alumnos, Mensualidades pagadas/pendientes, Eventos próximos. |
-|3. El usuario selecciona un botón del menú (ej. Listado de alumnos). | 4. El sistema carga la sección correspondiente (Listado de alumnos) en el lado derecho de la pantalla, sin ocultar el menú lateral.|
+|3. El usuario selecciona un botón del menú (ej. Listado de alumnos). | |
+| 4. El sistema carga la sección correspondiente (Listado de alumnos) en el lado derecho de la pantalla, sin ocultar el menú lateral.|
 | 5. El usuario interactúa con la nueva sección.| 6. El sistema procesa las interacciones (filtrar, ver, editar, etc.) manteniendo el menú lateral visible para permitir una nueva navegación.| |
 
 
