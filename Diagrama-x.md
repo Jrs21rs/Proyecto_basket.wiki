@@ -160,34 +160,39 @@
 |Los datos de pago ingresados no son válidos. |Mostrar un mensaje de error con detalles del dato inválido y permitir al usuario corregirlo.|
 |El sistema no puede guardar las características de pago.| Mostrar un mensaje de error e indicar al usuario que intente guardar nuevamente.|
 
-### Menú Principal
+### Botón eliminación 
 ## 
 
 | Campo| Información|
 | -----| ---- |
 | Autor | @Leidy&Jesus |
-| Nombre | < < Nombre corto con verbo en infinitivo > > |
-| Descripción | < < Detalle > > |
-| Datos salida| < < Listado o N/A > >  |
-| Actor | < < rol que ejecuta > >|
-| Requerimiento  base  | RQ-01 |
-| Precondiciones  | < < Listado o N/A > > |
-| Postcondiciones | < < Listado o N/A > >  |
+| Nombre | Eliminar alumno |
+| Descripción | Al presionar el botón de "eliminar alumno", el sistema deberá desplegar un panel donde se solicite el documento de identificación del alumno a eliminar. Una vez ingresado, el sistema seleccionará el documento en la base de datos, mostrará la información asociada al alumno, y pedirá la confirmación para proceder con la eliminación. |
+| Datos salida| Confirmación de eliminación del alumno o cancelación del proceso.  |
+| Actor | Usuario del sistema|
+| Requerimiento  base  | RQ-06 |
+| Precondiciones  | El alumno debe existir en la base de datos. El usuario debe tener permisos para eliminar alumnos. |
+| Postcondiciones | Si se confirma, el registro del alumno será eliminado de la base de datos. Si se cancela, el proceso de eliminación no continuará.  |
 | Mockup| < < Imagen de referencia > > |
 
 ## Flujo 
 
 | Actor | Sistema|
 | -----| ---- |
-| < < #. Acción realizada por el actor > > |  |
-| | < < Acción realizada por el sistema> >  |
+|El usuario presiona el botón "Eliminar alumno".|  El sistema despliega un panel donde solicita al usuario que ingrese el documento de identificación del alumno a eliminar. |
+|El usuario ingresa el documento del alumno y confirma la entrada. | El sistema busca en la base de datos el documento ingresado y muestra la información asociada al alumno (nombre, edad, contacto, etc.). |
+|El usuario revisa la información y confirma si desea eliminar al alumno.| El sistema solicita una segunda confirmación para proceder con la eliminación.|
+|El usuario confirma la eliminación del alumno.| El sistema elimina el registro del alumno de la base de datos y actualiza el listado de alumnos.|
+| El sistema notifica que el alumno ha sido eliminado correctamente.||
+
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
+| El documento ingresado no corresponde a ningún alumno registrado.| Mostrar un mensaje de error indicando que no se encontró el alumno, e invitar al usuario a ingresar un documento válido o cancelar el proceso. |
+|El sistema no puede eliminar el alumno de la base de datos.| Mostrar un mensaje de error indicando que no se pudo completar la eliminación, y ofrecer la opción de intentar nuevamente o contactar soporte.|
 
 ### Menú Principal
 ## 
