@@ -3,12 +3,12 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | @Leidy & Jesús |
-| Nombre | Crear botones de navegación en menú lateral |
-| Descripción | Crear un panel lateral con 4 botones para navegar entre los apartados: Página principal, Listado de alumnos, Mensualidades pagadas/pendientes, y Eventos próximos. El contenido del apartado seleccionado se desplegará en la parte derecha de la ventana sin ocultar el menú lateral. |
+| Nombre | Seleccionar botones de navegación en menú lateral |
+| Descripción | En el panel lateral con 4 botones podrá navegar entre los apartados: Página principal, Listado de alumnos, Mensualidades pagadas/pendientes, y Eventos próximos. El contenido del apartado seleccionado se desplegará en la parte derecha de la ventana sin ocultar el menú lateral. |
 | Datos salida|  N/A |
 | Actor | Usuario del sistema |
 | Requerimiento  base  | RQ-01 |
-| Precondiciones  | Usuario autenticado y con acceso a la interfaz del sistema. |
+| Precondiciones  | Usuario con acceso a la interfaz del sistema. |
 | Postcondiciones | El usuario visualizará la sección seleccionada sin recargar la página completa. |
 | Mockup| Imagen de referencia |
 
@@ -36,11 +36,11 @@
 | -----| ---- |
 | Autor | @Leidy & Jesús |
 | Nombre | Visualizar estadísticas clave en pantalla principal |
-| Descripción | Crear una pantalla principal que muestre estadísticas clave, como la cantidad de alumnos inscritos, mensualidades pagadas/pendientes y próximos eventos, permitiendo al usuario del sistema obtener una visión rápida de los datos importantes.|
+| Descripción | Mostrar en la pantalla principal estadísticas clave, como la cantidad de alumnos inscritos, mensualidades pagadas/pendientes y próximos eventos, permitiendo al usuario del sistema obtener una visión rápida de los datos importantes.|
 | Datos salida| Listado de estadísticas clave: cantidad de alumnos inscritos, mensualidades pagadas/pendientes, próximos eventos  |
 | Actor | Usuario del sistema|
 | Requerimiento  base  | RQ-02|
-| Precondiciones  | El usuario debe estar autenticado en el sistema. |
+| Precondiciones  | Usuario con acceso a la interfaz del sistema.|
 | Postcondiciones | El usuario visualizará las estadísticas clave en la pantalla principal sin necesidad de navegar por otros apartados.  |
 | Mockup| < < Imagen de referencia > > |
 
@@ -68,11 +68,11 @@
 | -----| ---- |
 | Autor | @Leidy & Jesús |
 | Nombre | Visualizar y filtrar listado de alumnos inscritos|
-| Descripción | Crear un apartado donde se muestre el listado de alumnos inscritos, mostrando datos clave como documento, nombres, edad, número de contacto, nombres del responsable y número de contacto del responsable. Este listado permitirá filtrar alumnos por documento, edad y/o nombre. |
+| Descripción | Mostrar el listado de alumnos inscritos, indicando datos clave como documento, nombres, edad, número de contacto, nombres del responsable y número de contacto del responsable. Este listado permitirá filtrar alumnos por documento, edad y/o nombre. |
 | Datos salida| Listado de alumnos con información personal, incluyendo filtros por documento, edad y nombre  |
 | Actor | Usuario del sistema|
 | Requerimiento  base  | RQ-03 |
-| Precondiciones  | El usuario debe tener permisos para acceder al listado de alumnos. |
+| Precondiciones  | Usuario con acceso al sistema. |
 | Postcondiciones | El usuario visualizará el listado de alumnos con la información correspondiente y podrá filtrar por los criterios seleccionados. |
 | Mockup| < < Imagen de referencia > > |
 
@@ -104,7 +104,7 @@
 | Datos salida| Registro del alumno con su información personal, física, del responsable y detalles de pago en la base de datos |
 | Actor | Usuario del sistema |
 | Requerimiento  base  | RQ-04 |
-| Precondiciones  | El usuario debe tener permisos para crear nuevos alumnos en el sistema. |
+| Precondiciones  | Usuario con acceso al sistema. |
 | Postcondiciones | El alumno nuevo será registrado correctamente en el sistema, incluyendo su información personal, física, del responsable y detalles de pago. |
 | Mockup| < < Imagen de referencia > > |
 
@@ -175,7 +175,7 @@
 | Datos salida| Confirmación de eliminación del alumno o cancelación del proceso.  |
 | Actor | Usuario del sistema|
 | Requerimiento  base  | RQ-06 |
-| Precondiciones  | El alumno debe existir en la base de datos. El usuario debe tener permisos para eliminar alumnos. |
+| Precondiciones  | El alumno debe existir en la base de datos. Usuario con acceso al sistema. |
 | Postcondiciones | Si se confirma, el registro del alumno será eliminado de la base de datos. Si se cancela, el proceso de eliminación no continuará.  |
 | Mockup| < < Imagen de referencia > > |
 
@@ -210,7 +210,7 @@
 | Datos salida| Listado de alumnos actualizado  |
 | Actor | Usuario|
 | Requerimiento  base  | RQ-07 |
-| Precondiciones  | Alumno registrado en el sistema. El usuario autenticado con los permisos adecuados|
+| Precondiciones  | Alumno registrado en el sistema. Usuario con acceso al sistema.|
 | Postcondiciones | Los datos del alumno se actualizan correctamente en el sistema. El listado de alumnos muestra la información modificada |
 | Mockup| < < Imagen de referencia > > |
 
@@ -272,7 +272,7 @@
 | Datos salida| Listado de eventos programados (partidos/entrenamientos) |
 | Actor | Usuario |
 | Requerimiento  base  | RQ-09 |
-| Precondiciones  |Los equipos y asistentes deben estar registrados en el sistema. Las instalaciones deben estar registradas con disponibilidad |
+| Precondiciones  | Los equipos y asistentes deben estar registrados en el sistema. Las instalaciones deben estar registradas con disponibilidad |
 | Postcondiciones | El calendario se actualiza con la nueva información del evento. Los asistentes reciben notificación de la convocatoria  |
 | Mockup| < < Imagen de referencia > > |
 
