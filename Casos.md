@@ -2,12 +2,12 @@
 
 | Codigo| Nombre corto| Prioridad|
 | -----| ---- |------|
-| CU01 | |alta| 
-| CU02 | |alta|
-| CU03 | |media|
-| CU04 | |alta|
-| CU05 | |media|
-| CU06 | |alta|
-| CU07 | |alta|
-| CU08 | |media|
-| CU09 | |media|
+| CU01 | Menú lateral |alta| 
+| CU02 | Pantalla Principal |alta|
+| CU03 | Listado de Alumnos |media|
+| CU04 | Alumno nuevo |alta|
+| CU05 | Características de pago |media|
+| CU06 | Botón eliminación |alta|
+| CU07 | Actualizar datos de alumnos |alta|
+| CU08 | Estado de mensualidades de alumnos |media|
+| CU09 | Fechas de eventos |media|
