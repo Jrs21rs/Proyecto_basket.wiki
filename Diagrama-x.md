@@ -1,39 +1,4 @@
 
-## Características de pago
-
-| Campo| Información|
-| -----| ---- |
-| Autor | @Leidy & Jesús |
-| Nombre | Definir características de pago  |
-| Descripción | Una vez completada la creación de un nuevo alumno, el sistema deberá permitir al usuario definir las características de pago, incluyendo la fecha de pago, el mes pagado, el valor pagado y los valores pendientes. |
-| Datos salida| Registro de la características de pago del alumno en la base de datos |
-| Actor | Usuario del sistema|
-| Requerimiento  base  | RQ-05 |
-| Precondiciones  | El alumno debe haber sido creado previamente con toda su información personal, física y del responsable. |
-| Postcondiciones | El sistema guardará las características de pago definidas y actualizará el registro del alumno.  |
-| Mockup| < < Imagen de referencia > > |
-
-### Flujo 
-
-| Actor | Sistema|
-| -----| ---- |
-|  1. El usuario completa el registro de un nuevo alumno. | |
-| | 2. El sistema muestra una pantalla o sección para definir las características de pago del alumno.  |
-| 3. El usuario ingresa la fecha de pago, el mes pagado, el valor pagado y los valores pendientes. | |
-| | 4. El sistema valida los datos ingresados y verifica que sean consistentes. |
-| 5. El usuario confirma los detalles de pago ingresados.| |
-| | 6. El sistema guarda las características de pago en la base de datos, vinculándolas al registro del alumno.|
-| | 7. El sistema notifica que las características de pago han sido registradas correctamente.| 
-| | 8. El registro del alumno se actualiza con la información de pago y se muestra en la lista de alumnos.|
-
-### Excepciones
-
-| Paso | Solución|
-| -----| ---- |
-| El sistema no muestra la sección de características de pago. | Mostrar un mensaje de error e intentar recargar la sección de pago. |
-|Los datos de pago ingresados no son válidos. |Mostrar un mensaje de error con detalles del dato inválido y permitir al usuario corregirlo.|
-|El sistema no puede guardar las características de pago.| Mostrar un mensaje de error e indicar al usuario que intente guardar nuevamente.|
-
 ## Botón eliminación
 
 | Campo| Información|
