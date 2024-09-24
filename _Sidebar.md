@@ -14,4 +14,4 @@
 ### Diseño
 
 ***
-* [Diagrama de casos de uso](https://github.com/Jrs21rs/Proyecto_basket/wiki/Requerimientos)
+* [Diagrama de casos de uso](https://github.com/Jrs21rs/Proyecto_basket/wiki/Diagramas-de-Caso-de-Uso)
