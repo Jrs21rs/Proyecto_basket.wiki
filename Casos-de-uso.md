@@ -2,7 +2,7 @@
 
 | Codigo| Nombre corto| Prioridad|
 | -----| ---- |------|
-| [CU01 ](https://github.com/Jrs21rs/Proyecto_basket/wiki/CU01)| Menú lateral |alta| 
+| [CU01 ](https://github.com/Jrs21rs/Proyecto_basket/wiki/CU01)| Crear alumno |alta| 
 | [CU02](https://github.com/Jrs21rs/Proyecto_basket/wiki/CU02)| Pantalla Principal |alta|
 | [CU03](https://github.com/Jrs21rs/Proyecto_basket/wiki/CU03) | Listado de Alumnos |media|
 | [CU04](https://github.com/Jrs21rs/Proyecto_basket/wiki/CU04) | Alumno nuevo |alta|
