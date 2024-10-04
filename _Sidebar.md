@@ -16,3 +16,7 @@
 ***
 * [Diagrama de Casos de Uso](https://github.com/Jrs21rs/Proyecto_basket/wiki/Diagramas-de-Caso-de-Uso)
 * [Diagrama de Clases (UML)]()
+
+### Pruebas
+
+**** [Plan de Pruebas](https://github.com/Jrs21rs/Proyecto_basket/wiki/Diagramas-de-Caso-de-Uso)
