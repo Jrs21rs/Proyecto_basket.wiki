@@ -20,4 +20,4 @@
 ### Pruebas
 
 ****
-* [Plan de Pruebas](https://github.com/Jrs21rs/Proyecto_basket/wiki/Diagramas-de-Caso-de-Uso)
+* [Plan de Pruebas](https://github.com/Jrs21rs/Proyecto_basket/wiki/Plan-de-Pruebas)
